@@ -1,0 +1,1 @@
+console.log('This is the new feature in branch b by others')
